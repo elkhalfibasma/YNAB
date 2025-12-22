@@ -4,3 +4,4 @@ from .models import BudgetData, IncomeData
 
 admin.site.register(BudgetData)
 admin.site.register(IncomeData)
+# SonarCloud analysis trigger
